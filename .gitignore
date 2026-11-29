@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+settings.json
+hand_mouse_log.txt
+hand_landmarker.task
